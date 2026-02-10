@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Teddy Day</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #ffeef2;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        #welcome-screen {
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        #welcome-screen:hover {
+            transform: scale(1.1);
+        }
+
+        #main-content {
+            display: none;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        h1 { color: #d63384; font-size: 2.5rem; }
+        h2 { color: #ff6b81; }
+        .teddy { font-size: 100px; margin: 20px 0; }
+        .footer { margin-top: 20px; font-weight: bold; color: #555; }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="welcome-screen" onclick="showTeddy()">
+        <h1>Hye Ma'am 👋</h1>
+        <p style="color: #888;">(Click to open your surprise!)</p>
+    </div>
+
+    <div id="main-content">
+        <div class="teddy">🧸</div>
+        <h2>Happy Teddy Day My Dear Ma'am</h2>
+        <div class="footer">Coding by: @poojaharode</div>
+    </div>
+
+    <script>
+        function showTeddy() {
+            document.getElementById('welcome-screen').style.display = 'none';
+            document.getElementById('main-content').style.display = 'block';
+        }
+    </script>
+
+</body>
+</html>
